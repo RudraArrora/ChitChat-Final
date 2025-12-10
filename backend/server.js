@@ -4,7 +4,6 @@ const dotenv = require("dotenv");
 const http = require("http");
 const { Server } = require("socket.io");
 const { addMessage } = require("./controllers/messageControllers");
-const { Socket } = require("socket.io-client");
 
 // dotenv in our server.js
 dotenv.config();
